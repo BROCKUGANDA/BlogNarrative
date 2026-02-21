@@ -24,7 +24,7 @@
   },
   "homepage": "https://github.com/SanjayKhatiChhetri/blogapp#readme",
   "dependencies": {
-    "bcrypt": "^5.1.1",
+    "bcrypt": "^6.0.0",
     "cors": "^2.8.5",
     "crypto": "^1.0.1",
     "dotenv": "^16.4.5",
@@ -39,6 +39,6 @@
   "devDependencies": {
     "concurrently": "^8.2.2",
     "live-server": "^1.2.2",
-    "nodemon": "^3.1.4"
+    "nodemon": "^3.1.14"
   }
 }
